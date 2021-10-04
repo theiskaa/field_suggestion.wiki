@@ -11,6 +11,7 @@ So, if you wanna use it. That's the best place to learn and understand the widge
 > 4. [Custom Usage](https://github.com/theiskaa/field_suggestion/wiki/Custom-Usage)
 > 5. [Builder Factory](https://github.com/theiskaa/field_suggestion/wiki/Builder-factory)
 > 6. [External Control](https://github.com/theiskaa/field_suggestion/wiki/External-control)
+> 7. [Class Suggestions](https://github.com/theiskaa/field_suggestion/wiki/Class-suggestions)
 
 ---
 
