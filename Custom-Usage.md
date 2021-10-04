@@ -1,6 +1,5 @@
-That's the part where we'd customize our `FieldSuggestion` widget by just providing properties.
-
-**Note:** Each property has its own explanation as a document comment. What that means, you could read them when you want on your favorite code editor. So, I won't write them here :D.
+That's the part where we'd customize our `FieldSuggestion` widget.<br>
+Each property has its own explanation as a document comment. What that means, you could read them when you want on your favorite code editor. So, I won't write them here :D.
 
 <img src="https://raw.githubusercontent.com/theiskaa/field_suggestion/develop/example/assets/custom.gif" align = "right" height = "250px">
 
