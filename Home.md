@@ -6,11 +6,12 @@ So, if you wanna use it. That's the best place to learn and understand the widge
 
 
 ### Articles
-- [Tips and Tricks](https://github.com/theiskaa/field_suggestion/wiki/Tips-and-Tricks)
+
+1. [Installing Guidline](https://github.com/theiskaa/field_suggestion/wiki/Installing)
+2. [Make ready your home widget by creating required options for FieldSuggestion](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion)
 
 ---
 
-- [Installing Guidline](https://github.com/theiskaa/field_suggestion/wiki/Installing)
-- [Make ready your home widget by creating required options for FieldSuggestion](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion)
+> [Tips and Tricks](https://github.com/theiskaa/field_suggestion/wiki/Tips-and-Tricks)
 
 
