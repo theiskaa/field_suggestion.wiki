@@ -8,6 +8,7 @@ So, if you wanna use it. That's the best place to learn and understand the widge
 > 1. [Installing Guidline](https://github.com/theiskaa/field_suggestion/wiki/Installing)
 > 2. [Make ready your home widget by creating required options for FieldSuggestion](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion)
 > 3. [Basic Usage](https://github.com/theiskaa/field_suggestion/wiki/Basic-Usage)
+> 4. [Custom Usage](https://github.com/theiskaa/field_suggestion/wiki/Custom-Usage)
 
 ---
 
