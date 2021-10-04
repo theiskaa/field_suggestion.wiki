@@ -1,4 +1,5 @@
 <p align="center">
+<br/>
   <img width="250" src="https://raw.githubusercontent.com/theiskaa/field_suggestion/develop/example/assets/logo.png" alt="Field Suggesion's Logo">
 </p>
 
