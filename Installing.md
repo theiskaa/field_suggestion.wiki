@@ -23,3 +23,7 @@ Alternatively, your editor might support or flutter pub get. Check the docs for 
 ```dart
 import 'package:field_suggestion/field_suggestion.dart';
 ```
+
+---
+
+### Alternatively, you can use installing guidelines from [pub.dev](https://pub.dev/packages/field_suggestion/install)
