@@ -1,4 +1,4 @@
-Builder factory is game changed for the `FieldSuggestion` widget. It makes you able to create your own suggestion items, with easy way.
+Builder factory is a game changer for the `FieldSuggestion` widget. It makes you able to create your own suggestion items, with easy way.
 
 It requires to take `suggestionList`, `textController`, and `itemBuilder`. <br>
 I guess you know a little bit about `suggestionList` and `textController` so I won't explain them in this article. But it's ok, you can read about [the basic required parameters](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion) for the `FieldSuggestion` widget to get the idea of them. Please read the article about the required parameters and then come back here.
