@@ -28,7 +28,10 @@ And now we can close the box when we tap on the screen. (You can do it everywher
        child: Scaffold( 
          body: Center(
            child: FieldSuggestion(
-             hint: 'test',
+             fieldDecoration: InputDecoration(
+               hintText: 'Email', // optional
+               labelText: 'Email' // optional
+             ),
              suggestionList: [], // Your suggestions list here...
              boxController: _boxController,
              textController: _textController,
