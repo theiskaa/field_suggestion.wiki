@@ -38,8 +38,12 @@ customSearch: (item, input) {
 <img src="https://raw.githubusercontent.com/theiskaa/field_suggestion/develop/example/assets/obj-list.gif" align = "right" height = "300px">
 
 ```dart
+
 FieldSuggestion(
-  hint: 'Email',
+  fieldDecoration: InputDecoration(
+    hintText: 'Email', // optional
+    labelText: 'Email' // optional
+  ),
   // If y're using list where are classes,
   // Don't forget adding search by property.
   // Or use [customSearch] property to implement custom searching functionality.
@@ -48,10 +52,8 @@ FieldSuggestion(
   //   return item.email.toString().contains(input);
   // },
   searchBy: ['email', 'username'],
-  itemTitleBy: 'username',
-  // If you provide [itemSubtitleBy] then suggestion item's
-  // subtitle automaticallty will be enabled.
-  itemSubtitleBy: 'email',
+  // If you're using default suggestion item widgets
+  // then title will be searchBy property's first value.
   boxController: thirdBoxController,
   textController: thirdTextController,
   suggestionList: userSuggestions,
@@ -62,3 +64,4 @@ FieldSuggestion(
     print(value['username']);
   },
 ),
+``
