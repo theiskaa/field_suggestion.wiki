@@ -5,11 +5,15 @@ Each property has its own explanation as a document comment. What that means, yo
 
 ```dart
 FieldSuggestion(
-  textController: secondTextController,
-  suggestionList: numSuggestions,
+  textController: secondTextController, // Required
+  suggestionList: numSuggestions, // Required
   boxController: secondBoxController,
+  customSearch: (item, input) {
+    // Default searching functionality
+    return item.toString().contains(input);
+  },
   onItemSelected: (value) {
-    // Do Something...
+    // Do Something ...
   },
   fieldDecoration: InputDecoration(
     hintText: "Phone Number",
@@ -19,7 +23,7 @@ FieldSuggestion(
   wDivider: true,
   divider: const SizedBox(height: 5),
   wSlideAnimation: true,
-  slideAnimationStyle: SlideAnimationStyle.LTR,
+  slideStyle: SlideStyle.LTR,
   slideCurve: Curves.linearToEaseOut,
   animationDuration: const Duration(milliseconds: 300),
   itemStyle: SuggestionItemStyle(
@@ -34,7 +38,6 @@ FieldSuggestion(
       ),
     ],
   ),
-  disableItemTrailing: true,
   boxStyle: SuggestionBoxStyle(
     backgroundColor: Colors.white,
     borderRadius: BorderRadius.circular(15),
