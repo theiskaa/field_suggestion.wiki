@@ -9,17 +9,16 @@ And before starting, I've to mention you should first look at [Make ready your h
 FieldSuggestion(
   textController: textEditingController,
   suggestionList: suggestionList,
-  hint: 'Email',
+  fieldDecoration: InputDecoration(
+    hintText: 'Email', // optional
+    labelText: 'Email' // optional
+  ),
 ),
 ```
 
 
 
 **Let's explain what means each property that we pass to the `FieldSuggestion` widget:**
-- `textController`: Takes the `TextEditingController` class to make able manipulating the field which placed on the background.
-- `suggestionList`: Takes `List<dynamic>` suggestions to generate matchers appropriate to the user's input
-- `hint`: Takes `String` We can imagine it like, hint for `TextField` but it will be placed as `hintText` and also as `labelText`.
-So the code on background would be something like that:
-```dart
-InputDecoration(hintText: 'Email', labelText: 'Email'),
-```
+- `textController`: Takes the `TextEditingController` class to make it able to manipulate the field placed on the background.
+- `suggestionList`: Takes `List<dynamic>` suggestions to generate matches appropriate to the user's input
+- `fieldDecoration`: Takes `InputDecoration` and puts it to field's decoration.
