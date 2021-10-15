@@ -27,7 +27,7 @@ List<double> suggestionList = [10.1, 10.2, 10.3];
 
 And also the `suggestionList` can be `List<Object>`. 
 Object means classes here. So, you can pass your models/classes as your suggestions.
-If you use it, it'd need some changes on your `FieldSuggestion` widget. So please look at the **Class Suggestions Doc**
+If you use it, it'd need some changes on your `FieldSuggestion` widget. So please look at the **[Class Suggestions Article](https://github.com/theiskaa/field_suggestion/wiki/Class-suggestions)**
 ```dart
 List<UserModel> suggestionList = [
   UserModel(email: 'test@gmail.com', username: 'user1', password: '1234567'),
