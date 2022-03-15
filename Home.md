@@ -1,7 +1,5 @@
-**Welcome to the official documentation of field_suggestion!** <br>
-Here you can find examples and explanations of the `FieldSuggestion` widget. <br>
-So, if you wanna use it. That's the best place to learn and understand the widget and then start creating beautiful autocomplete fields in your flutter app. <br>
-
+**Welcome to the documentation of field_suggestion!** <br>
+Right down below are listed useful articles to get help for using field suggestions.
 
 ### Articles
 
