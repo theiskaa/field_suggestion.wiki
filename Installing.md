@@ -1,8 +1,8 @@
 ## Use this package as a library
 
-#### Depend on it
-#### Run this command:
-#### With Flutter:
+**Depend on it** <br/>
+**Run this command:** <br/>
+**With Flutter:** <br/>
 ```
  $ flutter pub add field_suggestion
 ```
@@ -11,7 +11,7 @@ This will add a line like this to your package's pubspec.yaml (and run an implic
 
 ```yaml
 dependencies:
-  field_suggestion: ^0.2.0
+  field_suggestion: ^0.2.3
 ```
 
 Alternatively, your editor might support or flutter pub get. Check the docs for your editor to learn more.
