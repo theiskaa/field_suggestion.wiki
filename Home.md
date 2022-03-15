@@ -10,6 +10,7 @@ Right down below are listed useful articles to get help for using field suggesti
 
 ---
 
+> [How It Works](https://github.com/theiskaa/field_suggestion/wiki/How-It-Works)
 > [Tips and Tricks](https://github.com/theiskaa/field_suggestion/wiki/Tips-and-Tricks)
 
 
