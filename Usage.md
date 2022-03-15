@@ -6,13 +6,13 @@ If you're interested in, how the widget actually does work refer to the [How It 
 We need a `TextEditingController` object, and `suggestions` list.
 I've to mention that, you should look at before starting - [Make ready your home widget by creating required options for FieldSuggestion](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion) to understands the first steps of the `FieldSuggestion` widget.
 
-### Basic Usage:
-Text editing controller:
+## Basic Usage:
+#### Text editing controller:
 ```dart
 final textEditingController = TextEditingController();
 ```
 
-Suggestions data:
+#### Suggestions data:
 ```dart
 List<String> suggestions = [
    'johndoe@gmail.com'
@@ -22,7 +22,7 @@ List<String> suggestions = [
 ];
 ```
 
-Widget:
+#### Widget:
 ```dart
 FieldSuggestion(
   textController: textEditingController,
@@ -41,18 +41,18 @@ FieldSuggestion(
 )
 ```
 
-### Medium Usage
-Box controller:
+## Medium Usage
+#### Box controller:
 ```dart
 final boxController = BoxController();
 ```
 
-Text editing controller:
+#### Text editing controller:
 ```dart
 final textEditingController = TextEditingController();
 ```
 
-Suggestions data:
+#### Suggestions data:
 ```dart
 List<UserModel> suggestions = [
     UserModel(email: 'johndoe@gmail.com', username: 'johnDoe'),
@@ -62,7 +62,7 @@ List<UserModel> suggestions = [
 ];
 ```
 
-Widget:
+#### Widget:
 ```dart
 FieldSuggestion(
   textController: textEditingController,

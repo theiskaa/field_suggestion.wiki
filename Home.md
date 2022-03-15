@@ -5,8 +5,8 @@ Right down below are listed useful articles to get help for using field suggesti
 
 > 1. [Installing Guidline](https://github.com/theiskaa/field_suggestion/wiki/Installing)
 > 2. [Make ready your home widget by creating required options for FieldSuggestion](https://github.com/theiskaa/field_suggestion/wiki/Make-ready-your-home-widget-by-creating-required-options-for-FieldSuggestion)
-> 3. [Usage](https://github.com/theiskaa/field_suggestion/wiki/Basic-Usage)
-> 4. [External Control](https://github.com/theiskaa/field_suggestion/wiki/External-control)
+> 3. [Usage](https://github.com/theiskaa/field_suggestion/wiki/Usage)
+> 4. [External Control](https://github.com/theiskaa/field_suggestion/wiki/External-Control)
 
 ---
 
