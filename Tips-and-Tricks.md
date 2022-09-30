@@ -22,7 +22,7 @@ FieldSuggestion(
 ```
 
 ## Excellent Searching
-As you now the `search` option is required for FieldSuggestion. It gives developers accessibility to use their designing skills.
+As you know, the `search` option is required for FieldSuggestion. It gives developers accessibility to use their designing skills.
 As explained in [How It Works](https://github.com/theiskaa/field_suggestion/wiki/How-It-Works) article field suggestion uses search algorithm that
 you defined before to generate matchers from input and suggestions.
 
